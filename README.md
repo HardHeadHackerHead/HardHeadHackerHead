@@ -108,6 +108,29 @@ I build tools for coding with agents, managing Discord, and shipping Windows app
   <a href="https://github.com/HardHeadHackerHead/DrVibe">Source code</a>
 </p>
 
-## Game modding
+---
 
-My [Valheim mods](https://github.com/HardHeadHackerHead/valheim-mods) let you build from nearby chests and plan construction with ghost pieces. I also make [Unity modding tools](https://github.com/HardHeadHackerHead/unity-claude-tools) that let an AI assistant inspect a game while you play.
+<p align="center">
+  <a href="https://github.com/HardHeadHackerHead/valheim-mods"><img src="assets/valheim-mods.jpg" width="100%" alt="Valheim Mods"></a>
+</p>
+
+<p align="center">
+  <strong>Plan a longhouse with friends, recruit a Viking companion, or cross the fjord on a jet ski.</strong>
+</p>
+
+<p align="center">
+  <a href="https://github.com/HardHeadHackerHead/valheim-mods/tree/main/mods/AICompanion"><img src="https://raw.githubusercontent.com/HardHeadHackerHead/valheim-mods/main/dist/AICompanion.cover.png" width="32%" alt="AI Companion"></a> <a href="https://github.com/HardHeadHackerHead/valheim-mods/tree/main/mods/BuildOrders"><img src="https://raw.githubusercontent.com/HardHeadHackerHead/valheim-mods/main/dist/BuildOrders.cover.png" width="32%" alt="Build Orders"></a> <a href="https://github.com/HardHeadHackerHead/valheim-mods/tree/main/mods/CraftFromChests"><img src="https://raw.githubusercontent.com/HardHeadHackerHead/valheim-mods/main/dist/CraftFromChests.cover.png" width="32%" alt="Craft From Chests"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/HardHeadHackerHead/valheim-mods/tree/main/mods/PortalHub"><img src="https://raw.githubusercontent.com/HardHeadHackerHead/valheim-mods/main/dist/PortalHub.cover.png" width="32%" alt="Portal Hub"></a> <a href="https://github.com/HardHeadHackerHead/valheim-mods/tree/main/mods/SkalTavern"><img src="https://raw.githubusercontent.com/HardHeadHackerHead/valheim-mods/main/dist/SkalTavern.cover.png" width="32%" alt="Skal Tavern"></a> <a href="https://github.com/HardHeadHackerHead/valheim-mods/tree/main/mods/JetSkis"><img src="https://raw.githubusercontent.com/HardHeadHackerHead/valheim-mods/main/dist/JetSkis.cover.png" width="32%" alt="Quad’s Jet Skis"></a>
+</p>
+
+<p align="center">
+  I build these mods in C# with BepInEx. Once you’ve installed my mod manager, press <kbd>F7</kbd> in Valheim to browse, install, and update mods without leaving your world.
+</p>
+
+<p align="center">
+  <a href="https://github.com/HardHeadHackerHead/valheim-mods"><strong>Browse all mods</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/HardHeadHackerHead/valheim-mod-manager">Get the mod manager</a> &nbsp; · &nbsp;
+  <a href="https://github.com/HardHeadHackerHead/unity-claude-tools">Unity modding tools</a>
+</p>
