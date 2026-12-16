@@ -8,23 +8,87 @@
   <a href="mailto:me@davidhacker.com">Email</a>
 </p>
 
-I spent a decade building and supporting enterprise phone systems, including leading contact center deployments at RingCentral. Now I’m building [HeyQuad](https://heyquad.com/) for the business owner who’s halfway through a job when the next customer calls.
+I’m David, also known as **Quad**. I spent a decade in enterprise voice engineering and led contact center deployments at RingCentral. Now I build [HeyQuad](https://heyquad.com/) for small businesses and share my open-source work through [Quads Lab](https://quadslab.io/) in Tampa Bay, Florida.
 
-Here on GitHub, I work on voice apps, tools for coding agents, and the occasional Unity mod. I build in public at [Quads Lab](https://quadslab.io/) from Tampa Bay, Florida.
+## Voice software
 
-## Projects to explore
+HeyQuad answers the phone, Abe takes dictation, and Quadius talks back.
 
-| Project | What you can do with it |
-| :--- | :--- |
-| **[QuadFlow](https://github.com/HardHeadHackerHead/QuadFlow)** | Run Claude Code, Codex, and other terminal agents side by side. Give them a shared board for issues, plans, and releases. |
-| **[Discord MCP](https://github.com/HardHeadHackerHead/discord-mcp)** | Manage channels, roles, and permissions from your AI assistant with over 130 Discord tools. |
-| **[Abe](https://github.com/HardHeadHackerHead/honest-abe)** | Hold a key and dictate into any app. Run Whisper locally to keep your audio on your machine. |
-| **[Quadius](https://github.com/HardHeadHackerHead/quadius)** | Talk to a desktop companion that can see your screen and write its own tools. |
-| **[QwickCert](https://github.com/HardHeadHackerHead/qwickcert-sign-action)** | Sign Windows releases in GitHub Actions or use the [MCP server](https://github.com/HardHeadHackerHead/qwickcert-mcp) from your editor. |
+<table>
+  <tr>
+    <td width="28%" align="center" valign="middle">
+      <a href="https://heyquad.com/"><img src="assets/heyquad.jpg" alt="A green rotary phone" width="220"></a>
+    </td>
+    <td valign="middle">
+      <a href="https://heyquad.com/"><strong>HeyQuad</strong></a>
+      <p>When a business owner is out on a job, the AI receptionist can answer questions, book visits, and pass urgent calls to a person.</p>
+      <a href="https://heyquad.com/">Explore HeyQuad</a> &nbsp;·&nbsp; <a href="https://github.com/HardHeadHackerHead/heyquad-desktop-releases">Desktop releases</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="28%" align="center" valign="middle">
+      <a href="https://github.com/HardHeadHackerHead/honest-abe"><img src="assets/abe.jpg" alt="A studio microphone and a keycap" width="220"></a>
+    </td>
+    <td valign="middle">
+      <a href="https://github.com/HardHeadHackerHead/honest-abe"><strong>Abe</strong></a>
+      <p>Hold a key, speak, and your words appear wherever you’re typing. Run Whisper locally on Windows or macOS to keep audio on your machine.</p>
+      <a href="https://github.com/HardHeadHackerHead/honest-abe">Source</a> &nbsp;·&nbsp; <a href="https://github.com/HardHeadHackerHead/honest-abe/releases">Downloads</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="28%" align="center" valign="middle">
+      <a href="https://github.com/HardHeadHackerHead/quadius"><img src="assets/quadius.jpg" alt="A small robot wearing headphones" width="220"></a>
+    </td>
+    <td valign="middle">
+      <a href="https://github.com/HardHeadHackerHead/quadius"><strong>Quadius</strong></a>
+      <p>A desktop companion powered by Gemini Live. Ask it about what’s on your screen, talk through a problem, or have it write a new tool.</p>
+      <a href="https://github.com/HardHeadHackerHead/quadius">Source</a> &nbsp;·&nbsp; <a href="https://github.com/HardHeadHackerHead/quadius#readme">Setup</a>
+    </td>
+  </tr>
+</table>
+
+## Developer tools
+
+I build tools for coding with agents, managing Discord, and shipping Windows apps.
+
+<table>
+  <tr>
+    <td width="28%" align="center" valign="middle">
+      <a href="https://github.com/HardHeadHackerHead/QuadFlow"><img src="assets/quadflow.jpg" alt="Four purple terminal screens" width="220"></a>
+    </td>
+    <td valign="middle">
+      <a href="https://github.com/HardHeadHackerHead/QuadFlow"><strong>QuadFlow</strong></a>
+      <p>Run Claude Code and Codex in neighboring terminals. The built-in CLI lets your agents read the same issues and update the same project board you use.</p>
+      <a href="https://github.com/HardHeadHackerHead/QuadFlow">Source</a> &nbsp;·&nbsp; <a href="https://github.com/HardHeadHackerHead/QuadFlow/releases">Releases</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="28%" align="center" valign="middle">
+      <a href="https://github.com/HardHeadHackerHead/discord-mcp"><img src="assets/discord.jpg" alt="Two indigo speech bubbles" width="220"></a>
+    </td>
+    <td valign="middle">
+      <a href="https://github.com/HardHeadHackerHead/discord-mcp"><strong>Discord MCP</strong></a>
+      <p>Manage a Discord server from your coding assistant. Set up channels, assign roles, and adjust permissions with more than 130 tools.</p>
+      <a href="https://github.com/HardHeadHackerHead/discord-mcp">Source</a> &nbsp;·&nbsp; <a href="https://www.npmjs.com/package/@quadslab.io/discord-mcp">npm package</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="28%" align="center" valign="middle">
+      <a href="https://qwickcert.com/"><img src="assets/qwickcert.jpg" alt="A green checkmark on a shield" width="220"></a>
+    </td>
+    <td valign="middle">
+      <a href="https://qwickcert.com/"><strong>QwickCert</strong></a>
+      <p>Sign Windows releases from GitHub Actions or your editor. Only a 32-byte digest leaves the build machine for signing.</p>
+      <a href="https://github.com/HardHeadHackerHead/qwickcert-sign-action">GitHub Action</a> &nbsp;·&nbsp; <a href="https://github.com/HardHeadHackerHead/qwickcert-mcp">MCP server</a>
+    </td>
+  </tr>
+</table>
 
 ## After hours
 
-I make [Valheim mods](https://github.com/HardHeadHackerHead/valheim-mods) and [tools for Unity modders](https://github.com/HardHeadHackerHead/unity-claude-tools). I also built **[Dr. Vibe](https://github.com/HardHeadHackerHead/DrVibe)**, a tiny pixel scientist who types along with you, celebrates your commits, and reminds you to drink water.
+My [Valheim mods](https://github.com/HardHeadHackerHead/valheim-mods) let you build from nearby chests and plan construction with ghost pieces. I also make [Unity modding tools](https://github.com/HardHeadHackerHead/unity-claude-tools) that let an AI assistant inspect a game while you play.
+
+Then there’s **[Dr. Vibe](https://github.com/HardHeadHackerHead/DrVibe)**. He types when you type, celebrates your commits, and reminds you to drink water.
 
 <p align="center">
   <a href="https://github.com/HardHeadHackerHead/DrVibe"><img src="https://raw.githubusercontent.com/HardHeadHackerHead/DrVibe/main/docs/images/hero.gif" width="752" alt="Dr. Vibe coding, celebrating, and levitating"></a>
