@@ -84,12 +84,30 @@ I build tools for coding with agents, managing Discord, and shipping Windows app
   </tr>
 </table>
 
-## After hours
-
-My [Valheim mods](https://github.com/HardHeadHackerHead/valheim-mods) let you build from nearby chests and plan construction with ghost pieces. I also make [Unity modding tools](https://github.com/HardHeadHackerHead/unity-claude-tools) that let an AI assistant inspect a game while you play.
-
-Then there’s **[Dr. Vibe](https://github.com/HardHeadHackerHead/DrVibe)**. He types when you type, celebrates your commits, and reminds you to drink water.
+---
 
 <p align="center">
-  <a href="https://github.com/HardHeadHackerHead/DrVibe"><img src="https://raw.githubusercontent.com/HardHeadHackerHead/DrVibe/main/docs/images/hero.gif" width="752" alt="Dr. Vibe coding, celebrating, and levitating"></a>
+  <a href="https://github.com/HardHeadHackerHead/DrVibe"><img src="assets/dr-vibe.png" width="100%" alt="Dr. Vibe"></a>
 </p>
+
+<p align="center">
+  <strong>A tiny scientist who lives on your taskbar and codes along with you.</strong>
+</p>
+
+<p align="center">
+  <a href="https://github.com/HardHeadHackerHead/DrVibe"><img src="https://raw.githubusercontent.com/HardHeadHackerHead/DrVibe/main/docs/images/hero.gif" width="100%" alt="Five Dr. Vibe characters typing, celebrating commits, and levitating"></a>
+</p>
+
+<p align="center">
+  He cheers when you commit, gets sleepy during long sessions, and notices when Claude Code keeps editing the same file. Pick a scientist or draw your own in the built-in sprite editor.
+</p>
+
+<p align="center">
+  <a href="https://drvibe.io/downloads"><strong>Download for Windows</strong></a> &nbsp; · &nbsp;
+  <a href="https://drvibe.io/">Meet Dr. Vibe</a> &nbsp; · &nbsp;
+  <a href="https://github.com/HardHeadHackerHead/DrVibe">Source code</a>
+</p>
+
+## Game modding
+
+My [Valheim mods](https://github.com/HardHeadHackerHead/valheim-mods) let you build from nearby chests and plan construction with ghost pieces. I also make [Unity modding tools](https://github.com/HardHeadHackerHead/unity-claude-tools) that let an AI assistant inspect a game while you play.
